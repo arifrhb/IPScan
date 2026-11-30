@@ -133,7 +133,7 @@ public partial class MainForm : Form
         lblTargetInfo.Text = "0 targets";
 
         var ver = System.Reflection.Assembly.GetExecutingAssembly().GetName().Version;
-        lblVersionStrip.Text = ver != null ? $"v{ver.Major}.{ver.Minor}.{ver.Build}" : "v1.2.1";
+        Text = $"{Text} v{ver?.ToString(3) ?? "v1.2.1"}";
 
         ActiveControl = txtInput;
 
